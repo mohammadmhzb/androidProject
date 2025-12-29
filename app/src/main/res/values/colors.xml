@@ -1,0 +1,14 @@
+<resources>
+    <!-- Primary Colors -->
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+
+    <!-- Secondary -->
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+
+    <!-- Backgrounds -->
+    <color name="background_light">#ECEFF1</color>
+    <color name="background_dark">#121212</color>
+</resources>
